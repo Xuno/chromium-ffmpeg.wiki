@@ -6,3 +6,6 @@ hevc in html5 video
 
 
 Build for linux (x64)
+as part of [chromium src](https://chromium.googlesource.com/chromium/src/)
+with relative path in src: _third_party/ffmpeg_
+ 
